@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Dunes Auto</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+}
+
+header {
+    background: #111;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #222;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: gold;
+    color: black;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') center/cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+}
+
+.container {
+    padding: 40px;
+}
+
+.inventory {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.car {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.car img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+button {
+    background: gold;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background: #c9a300;
+}
+
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Golden Dunes Auto</h1>
+    <p>Your Trusted Source for Quality Vehicles</p>
+</header>
+
+<nav>
+    <a href="#inventory">Inventory</a>
+    <a href="#finance">Financing</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Drive Your Dream Car Today</h1>
+</section>
+
+<section class="container" id="inventory">
+    <h2>Featured Inventory</h2>
+    <div class="inventory">
+        
+        <div class="car">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d">
+            <h3>2018 BMW 5 Series</h3>
+            <p>$24,999</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="car">
+            <img src="https://images.unsplash.com/photo-1549924231-f129b911e442">
+            <h3>2017 Toyota Camry</h3>
+            <p>$15,500</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="car">
+            <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d">
+            <h3>2020 Jeep Compass</h3>
+            <p>$19,800</p>
+            <button>View Details</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="container" id="finance">
+    <h2>Easy Financing</h2>
+    <p>We work with multiple lenders to get you approved fast — no matter your credit situation.</p>
+</section>
+
+<section class="container" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Location: Your City Here</p>
+    <p>📞 Phone: (XXX) XXX-XXXX</p>
+    <p>📧 Email: sales@goldendunesauto.com</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required style="width:100%; padding:10px; margin:10px 0;">
+        <input type="email" placeholder="Your Email" required style="width:100%; padding:10px; margin:10px 0;">
+        <textarea placeholder="Message" required style="width:100%; padding:10px; margin:10px 0;"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<div class="footer">
+    <p>© 2026 Golden Dunes Auto | All Rights Reserved</p>
+</div>
+
+</body>
+</html>
